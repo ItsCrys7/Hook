@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10 idei creative de promovare pentru bugete mici</title>
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #b7794b;
+      --accent-dark: #8f5c37;
+      --soft: #efe4d8;
+      --line: #eadfD2;
+      --success: #2f855a;
+      --shadow: 0 18px 40px rgba(31, 41, 55, 0.08);
+      --radius: 22px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #fbf8f3 0%, #f7f4ef 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .floating-brand {
+      position: fixed;
+      top: 18px;
+      left: 18px;
+      z-index: 20;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px 8px 10px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(183, 121, 75, 0.2);
+      border-radius: 999px;
+      box-shadow: 0 10px 28px rgba(31, 41, 55, 0.12);
+      backdrop-filter: blur(6px);
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: #fff;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      letter-spacing: -0.02em;
+    }
+
+    .brand-text {
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 12px;
+      color: var(--accent-dark);
+    }
+
+    .hero {
+      padding: 64px 0 36px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--accent-dark);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.08;
+      margin: 0 0 18px;
+      letter-spacing: -0.03em;
+    }
+
+    .lead {
+      font-size: 19px;
+      color: var(--muted);
+      margin: 0 0 26px;
+      max-width: 720px;
+    }
+
+    .hero-points {
+      display: grid;
+      gap: 12px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hero-points li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 16px;
+    }
+
+    .check {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 999px;
+      background: #e7f6ed;
+      color: var(--success);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(183, 121, 75, 0.12);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .optin-card {
+      padding: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .optin-card::before {
+      content: "";
+      position: absolute;
+      inset: auto -80px -80px auto;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(183,121,75,0.16), transparent 70%);
+      pointer-events: none;
+    }
+
+    .optin-title {
+      font-size: 24px;
+      line-height: 1.2;
+      margin: 0 0 10px;
+    }
+
+    .optin-subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 0 18px;
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+    }
+
+    input {
+      width: 100%;
+      padding: 15px 16px;
+      border-radius: 14px;
+      border: 1px solid #ddd2c7;
+      font-size: 16px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      background: #fff;
+    }
+
+    input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(183, 121, 75, 0.12);
+    }
+
+    .btn {
+      border: none;
+      border-radius: 14px;
+      padding: 16px 18px;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      background: var(--accent);
+      color: white;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .micro {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    section {
+      padding: 30px 0;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 3.2vw, 42px);
+      line-height: 1.12;
+      margin: 0 0 14px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-intro {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 840px;
+    }
+
+    .questions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .question-card {
+      padding: 22px;
+    }
+
+    .question-card strong {
+      display: block;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .benefit-card {
+      padding: 22px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .benefit-card h3 {
+      margin: 0 0 6px;
+      font-size: 19px;
+    }
+
+    .benefit-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .band {
+      padding: 26px;
+      background: linear-gradient(135deg, #fff 0%, #fbf5ef 100%);
+    }
+
+    .band h3 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+
+    .band p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .band .inline-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 12px;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .about-card,
+    .authority-card {
+      padding: 28px;
+    }
+
+    .about-card p,
+    .authority-card p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .about-card p:last-child,
+    .authority-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .testimonial {
+      padding: 24px;
+    }
+
+    .quote {
+      font-size: 17px;
+      color: var(--text);
+      margin: 0 0 16px;
+    }
+
+    .author {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .footer-cta {
+      padding-bottom: 70px;
+    }
+
+    .footer-cta .card {
+      padding: 34px;
+      text-align: center;
+    }
+
+    .footer-cta p {
+      margin: 0 auto 22px;
+      color: var(--muted);
+      max-width: 760px;
+      font-size: 18px;
+    }
+
+    .footer-cta form {
+      max-width: 780px;
+      margin: 0 auto;
+      grid-template-columns: 1fr 1fr auto;
+      align-items: center;
+    }
+
+    .small-note {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .questions,
+      .benefits,
+      .about,
+      .testimonials {
+        grid-template-columns: 1fr;
+      }
+
+      .band .inline-form,
+      .footer-cta form {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="floating-brand" aria-label="Mentoris">
+    <div class="brand-badge">M</div>
+    <div class="brand-text">Mentoris</div>
+  </div>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Ghid gratuit pentru promovare</div>
+        <h1>10 idei creative de promovare pentru bugete mici</h1>
+        <p class="lead">
+          Află cum să îți promovezi cursul, programul sau expertiza fără să investești sume mari în reclame și fără să simți că trebuie să devii un vânzător agresiv.
+        </p>
+
+        <ul class="hero-points">
+          <li><span class="check">✓</span><span>Idei simple și aplicabile, potrivite chiar și dacă ești la început.</span></li>
+          <li><span class="check">✓</span><span>Metode de promovare care pun accent pe claritate, nu pe presiune.</span></li>
+          <li><span class="check">✓</span><span>Inspirație concretă pentru mai multă vizibilitate cu resurse puține.</span></li>
+        </ul>
+      </div>
+
+      <aside class="card optin-card">
+        <h2 class="optin-title">Primește ghidul pe email</h2>
+        <p class="optin-subtitle">Completează mai jos și îți trimit imediat materialul gratuit.</p>
+        <form>
+          <input type="text" placeholder="Prenumele tău" />
+          <input type="email" placeholder="Adresa ta de email" />
+          <button class="btn" type="submit">Vreau cele 10 idei</button>
+        </form>
+        <div class="micro">Fără spam. Doar idei utile și conținut relevant.</div>
+      </aside>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Te regăsești în una dintre situațiile astea?</h2>
+      <p class="section-intro">
+        Dacă da, ghidul acesta a fost creat exact pentru tine.
+      </p>
+
+      <div class="questions">
+        <div class="card question-card">
+          <strong>Ai ceva valoros de oferit, dar nu știi cum să te faci remarcat(ă) fără bugete mari de marketing?</strong>
+        </div>
+        <div class="card question-card">
+          <strong>Simți că toată lumea promovează mai tare, mai des și mai agresiv decât tine, iar tu nu vrei să faci compromisuri?</strong>
+        </div>
+        <div class="card question-card">
+          <strong>Ai amânat promovarea cursului sau ofertei tale pentru că nu știi ce să faci concret și nu vrei să pari insistent(ă)?</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">În acest material gratuit îți arăt cum poți să:</h2>
+      <div class="benefits">
+        <div class="card benefit-card">
+          <div class="check">✓</div>
+          <div>
+            <h3>Atragi atenția asupra ofertei tale</h3>
+            <p>Fără să depinzi de campanii complicate sau de un buget mare de reclame.</p>
+          </div>
+        </div>
+        <div class="card benefit-card">
+          <div class="check">✓</div>
+          <div>
+            <h3>Folosești idei ușor de implementat</h3>
+            <p>Chiar dacă lucrezi singur(ă) și nu ai o echipă de marketing în spate.</p>
+          </div>
+        </div>
+        <div class="card benefit-card">
+          <div class="check">✓</div>
+          <div>
+            <h3>Transformi expertiza în mesaje clare</h3>
+            <p>Ca oamenii să înțeleagă rapid de ce merită să te urmărească și să cumpere.</p>
+          </div>
+        </div>
+        <div class="card benefit-card">
+          <div class="check">✓</div>
+          <div>
+            <h3>Promovezi autentic și constant</h3>
+            <p>Fără să te simți fals(ă), obosit(ă) sau blocat(ă) de presiunea de a performa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="card band">
+        <h3>Promovarea nu trebuie să fie scumpă ca să funcționeze.</h3>
+        <p>
+          Uneori ai nevoie doar de idei mai bune, mai potrivite pentru tine și pentru oamenii pe care vrei să îi ajuți.
+        </p>
+        <form class="inline-form">
+          <input type="text" placeholder="Prenumele tău" />
+          <input type="email" placeholder="Adresa ta de email" />
+          <button class="btn" type="submit">Trimite-mi ghidul</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container about">
+      <div class="card authority-card">
+        <h2 class="section-title" style="font-size: 32px;">Cine sunt eu să vorbesc despre acest lucru?</h2>
+        <p>
+          Te ajut să îți transformi cunoștințele, experiența și expertiza într-o ofertă clară, valoroasă și ușor de promovat online.
+        </p>
+        <p>
+          Lucrez cu profesioniști, consultanți, traineri, specialiști și experți care au ceva important de predat, dar care nu se regăsesc în stilul de marketing zgomotos sau artificial.
+        </p>
+      </div>
+
+      <div class="card about-card">
+        <h2 class="section-title" style="font-size: 32px;">Ce cred eu despre vânzarea cursurilor online</h2>
+        <p>
+          Cred că poți vinde cursuri online și programe educaționale într-un mod autentic, clar și profitabil, fără să copiezi formule care nu ți se potrivesc.
+        </p>
+        <p>
+          Când ai un mesaj bun și o promovare inteligentă, nu mai ai nevoie să „strigi” mai tare decât ceilalți. Ai nevoie doar să fii mai clar(ă), mai relevant(ă) și mai consecvent(ă).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Ce spun clienții mei</h2>
+      <p class="section-intro">Poți înlocui textele de mai jos cu testimoniale reale.</p>
+
+      <div class="testimonials">
+        <div class="card testimonial">
+          <p class="quote">„Am înțeles pentru prima dată cum să îmi promovez expertiza fără să simt că forțez lucrurile. Totul a devenit mult mai clar și mai aplicabil.”</p>
+          <div class="author">— Prenume Client, rol / domeniu</div>
+        </div>
+        <div class="card testimonial">
+          <p class="quote">„Mi-au plăcut ideile simple, dar foarte bine gândite. Am plecat cu direcție, claritate și mai mult curaj să ies în față.”</p>
+          <div class="author">— Prenume Client, rol / domeniu</div>
+        </div>
+        <div class="card testimonial">
+          <p class="quote">„În sfârșit, o abordare de promovare care nu sună a marketing gol, ci a comunicare reală și strategică.”</p>
+          <div class="author">— Prenume Client, rol / domeniu</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="footer-cta">
+    <div class="container">
+      <div class="card">
+        <h2 class="section-title">Descarcă acum ghidul gratuit</h2>
+        <p>
+          Primește „10 idei creative de promovare pentru bugete mici” și fă primul pas către o promovare mai simplă, mai clară și mai potrivită pentru tine.
+        </p>
+        <form>
+          <input type="text" placeholder="Prenumele tău" />
+          <input type="email" placeholder="Adresa ta de email" />
+          <button class="btn" type="submit">Vreau ghidul gratuit</button>
+        </form>
+        <!-- <div class="small-note">Aici poți conecta formularul tău la MailerLite, ConvertKit, Brevo, Mailchimp sau alt tool de email marketing.</div> -->
+      </div>
+    </div>
+  </section>
+</body>
+</html>
